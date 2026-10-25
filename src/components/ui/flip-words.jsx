@@ -88,3 +88,4 @@ export const FlipWords = ({ words, duration = 3000, className }) => {
     </AnimatePresence>
   );
 };
+

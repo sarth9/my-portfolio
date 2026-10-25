@@ -90,3 +90,4 @@ const Sparkle = ({ id, x, y, color, delay, scale }) => {
 };
 
 export default SparklesText;
+

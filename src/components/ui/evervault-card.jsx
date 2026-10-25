@@ -99,3 +99,4 @@ export const Icon = ({ className, ...rest }) => {
     </svg>
   );
 };
+

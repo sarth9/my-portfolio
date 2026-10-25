@@ -55,27 +55,27 @@ const ExperienceSection = () => {
   const experiences = [
     {
       icon: Network,
-      title: "WordPress Developer",
-      company: "Fiverr",
-      period: "2019 - 2020",
+      title: "Full Stack Intern",
+      company: "Srchout Software",
+      period: "Aug 2026 – Present",
       description:
-        "Worked on developing and customizing WordPress websites for clients globally.",
+        "Built backend services for Bonddy, a dating and social networking platform, using Node.js, Express, TypeScript, Prisma, and MySQL, with a React Native client. Implemented email, phone OTP, and Google OAuth login with short-lived JWT access tokens and hashed, rotating refresh tokens; added a keyword moderation service that blocks toxic text before storage. Engineered Socket.IO messaging with typing indicators, read receipts, and presence tracking; enforced tier-based daily message quotas inside socket handlers using Redis.",
     },
     {
       icon: Layers,
-      title: "Junior Frontend Developer",
-      company: "Sera Programmer",
-      period: "2021 - 2023",
+      title: "Client Projects – Hyperlocal Commerce & Digital Identity",
+      company: "NID & Digi Dukaan",
+      period: "Ongoing",
       description:
-        "Assisted in building and optimizing user interfaces with a focus on responsive and interactive designs.",
+        "Building a hyperlocal commerce and digital identity platform where one verified account switches between consumer, merchant, and delivery-partner identities, enforced by backend identity guards. Developed the REST backend with Express 5, TypeScript, MongoDB, and Zod using layered clean architecture and idempotency middleware for financial operations. Integrated an offline Three.js 3D shopping world into React Native via WebView with a typed JS bridge; added localization for 13 Indian languages including right-to-left layouts.",
     },
     {
       icon: Code2,
-      title: "JavaScript Developer",
-      company: "OlovJS (Sera Programmer)",
-      period: "2023 - Present",
+      title: "Client Projects – Grassroots Cricket Management",
+      company: "Dravidian Sportiveta (KOP)",
+      period: "Ongoing",
       description:
-        "Contributed to developing JavaScript libraries and enhancing framework functionalities.",
+        "Building a grassroots cricket management platform covering onboarding, squad recruitment, tournament scheduling, match management, and leaderboards, with a Next.js admin portal. Implemented multi-role accounts (Player, Manager, Organiser, Scorer) with server-enforced role switching and matchday squad rotation using atomic validations for swap limits and lineup locks. Designed an append-only dual-token reward ledger (K-Points, V-Points) with audit trails; built admin features with 6-role RBAC, TOTP 2FA, and audit logging.",
     },
   ];
 
@@ -135,3 +135,4 @@ const ExperienceSection = () => {
 };
 
 export default ExperienceSection;
+

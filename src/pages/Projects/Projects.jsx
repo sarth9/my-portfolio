@@ -5,44 +5,44 @@ import PropTypes from "prop-types";
 
 const projects = [
   {
-    title: "Olova! A Lightweight JavaScript Library",
+    title: "Darukaa Earth",
     description:
-      "A lightweight JavaScript library for creating beautiful, responsive UI components.",
+      "Built a geospatial platform rendering GeoJSON polygons with Next.js and Leaflet, backed by FastAPI and PostgreSQL; added versioned REST APIs, JWT auth, RBAC, and time-series dashboards.",
     src: "rock.jpg",
     link: "https://i.postimg.cc/DwgWTfP0/Annotation-2025-03-19-113338.png",
     color: "#5196fd",
-    githubLink: "https://github.com/olovajs/olova",
-    liveLink: "https://olova.js.org/",
+    githubLink: "https://github.com/sarth9/darukaa-earth",
+    liveLink: "https://darukaa-earth.vercel.app",
   },
   {
-    title: "A sleek portfolio built with React and Tailwind CSS ",
+    title: "SyncTube Party",
     description:
-      "A sleek portfolio built with React and Tailwind CSS to showcase your skills, projects, and experience in a modern design.",
+      "Built a real-time watch-party app synchronizing video playback across WebSocket clients, with message history, connection recovery, and role-based access control.",
     src: "tree.jpg",
     link: "https://i.postimg.cc/J75CKyrs/Annotation-2025-04-01-203959.png",
     color: "#8f89ff",
-    githubLink: "https://github.com/seraprogrammer/portfolio",
-    liveLink: "https://codervai.vercel.app",
+    githubLink: "https://github.com/sarth9/sync-tube-party",
+    liveLink: "https://synctube-party.vercel.app",
   },
   {
-    title: "🚀 CodeWhisperer",
+    title: "NID & Digi Dukaan",
     description:
-      "🚀 CodeWhisperer A powerful online code editor built with React and Tailwind CSS. Featuring real-time code execution, syntax highlighting, multi-language support, and a sleek UI. Start coding instantly! 💻✨",
+      "Building a hyperlocal commerce and digital identity platform where one verified account switches between consumer, merchant, and delivery-partner identities, enforced by backend identity guards.",
     src: "water.jpg",
     link: "https://i.postimg.cc/J4jPVFY0/Annotation-2025-04-01-204723.png",
     color: "#fff",
-    githubLink: "https://github.com/seraprogrammer/codewhisperer",
-    liveLink: "https://codewhisperer.vercel.app/",
+    githubLink: "https://github.com/sarth9/digi-dukaan",
+    liveLink: "https://digi-dukaan.vercel.app",
   },
   {
-    title: "CodeKori 🔥",
+    title: "Dravidian Sportiveta (KOP)",
     description:
-      "CodeKori is a powerful online code editor built with React and Tailwind CSS. Featuring real-time code execution, syntax highlighting, multi-language support, and a sleek UI. Start coding instantly! 💻✨",
+      "Building a grassroots cricket management platform covering onboarding, squad recruitment, tournament scheduling, match management, and leaderboards, with a Next.js admin portal.",
     src: "house.jpg",
     link: "https://i.postimg.cc/cHQr4fpR/Annotation-2025-04-01-205350.png",
     color: "#ed649e",
-    githubLink: "https://github.com/seraprogrammer/CodeKori",
-    liveLink: "https://codekori.js.org",
+    githubLink: "https://github.com/sarth9/dravidian-sportiveta",
+    liveLink: "https://dravidian-sportiveta.vercel.app",
   },
 ];
 
@@ -292,3 +292,4 @@ Card.propTypes = {
   githubLink: PropTypes.string.isRequired,
   liveLink: PropTypes.string.isRequired,
 };
+

@@ -1,5 +1,4 @@
 import HeroImg from "@/assets/images/hero.jpg";
-import OlovaLogo from "@/assets/images/olova.png";
 
 export default function About() {
   return (
@@ -15,7 +14,7 @@ export default function About() {
                 <img
                   src={HeroImg}
                   className="rounded-[15px] shadow block"
-                  alt="payments illustration"
+                  alt="Sarth"
                   width={1207}
                   height={929}
                 />
@@ -24,44 +23,41 @@ export default function About() {
 
             <div className="relative space-y-4">
               <p className="text-white">
-                Hello! I'm Nazmul Hossain, a passionate JavaScript developer
-                specializing in creating innovative web solutions and
-                user-friendly interfaces.{" "}
+                Hello! I'm Sarth, a Software Engineer specializing in full-stack
+                and backend development with Node.js, TypeScript, React Native,
+                and MySQL/PostgreSQL/MongoDB.{" "}
+
                 <span className="font-bold text-white">
-                  As the creator of the OlovaJS UI Framework
+                  Passionate about building scalable backend services and
+                  cross-platform mobile applications.
                 </span>
-                , I'm dedicated to simplifying development workflows.
+                , I'm dedicated to delivering production-grade solutions.
               </p>
               <p className="text-white">
-                My focus is on making web development faster, easier, and
-                accessible to all developers. Currently, I'm expanding into
-                backend development to grow as a full-stack developer and create
-                seamless, robust web applications.
+                My focus is on creating robust, real-time systems — from
+                messaging platforms with Socket.IO and Redis to geolocation
+                engines, async job pipelines with BullMQ, and secure
+                authentication with JWT and OAuth. Currently, I'm expanding into
+                full-stack development to build seamless, end-to-end web and
+                mobile applications.
               </p>
 
               <div className="pt-6">
                 <blockquote className="border-l-4 border-gray-300 pl-4">
                   <p className="text-white">
                     I'm a lifelong learner and innovator, driven by a desire to
-                    contribute to the developer community with new ideas and
-                    tools that deliver real value. As the creator of OlovaJS,
-                    I'm pushing the boundaries of JavaScript frameworks to
-                    empower developers worldwide.
+                    build tools and platforms that deliver real value. From
+                    geospatial dashboards to real-time watch-party apps, I'm
+                    pushing the boundaries of what full-stack engineering can
+                    achieve.
                   </p>
 
                   <div className="mt-6 space-y-3">
                     <cite className="block font-medium text-white">
-                      Nazmul Hossain, Creator of
+                      Sarth, Software Engineer
                     </cite>
                     <div className="flex items-center gap-2">
-                      <img
-                        className="h-5 w-fit"
-                        src={OlovaLogo}
-                        alt="Olova Logo"
-                        height="20"
-                        width="auto"
-                      />
-                      <span className="text-white">OlovaJS</span>
+                      <span className="text-white">Full-Stack & Backend</span>
                     </div>
                   </div>
                 </blockquote>

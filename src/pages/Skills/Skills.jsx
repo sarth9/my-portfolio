@@ -26,6 +26,9 @@ import {
   SiFirebase,
   SiVercel,
   SiVite,
+  SiRedis,
+  SiPrisma,
+  SiSocketdotio,
 } from "react-icons/si";
 import { TbBrandVscode } from "react-icons/tb";
 import { BsFileEarmarkCode, BsGrid1X2 } from "react-icons/bs";
@@ -104,7 +107,15 @@ const SkillsSection = () => {
           icon: <FaNodeJs className="w-4 h-4 text-[#339933]" />,
         },
         {
+          name: "Express.js",
+          icon: <FaNodeJs className="w-4 h-4 text-[#339933]" />,
+        },
+        {
           name: "Python",
+          icon: <FaPython className="w-4 h-4 text-[#3776AB]" />,
+        },
+        {
+          name: "FastAPI",
           icon: <FaPython className="w-4 h-4 text-[#3776AB]" />,
         },
         {
@@ -112,7 +123,23 @@ const SkillsSection = () => {
           icon: <SiPostgresql className="w-4 h-4 text-[#336791]" />,
         },
         {
+          name: "MySQL",
+          icon: <SiPostgresql className="w-4 h-4 text-[#336791]" />,
+        },
+        {
           name: "MongoDB",
+          icon: <SiMongodb className="w-4 h-4 text-[#47A248]" />,
+        },
+        {
+          name: "Redis",
+          icon: <SiRedis className="w-4 h-4 text-[#DC443F]" />,
+        },
+        {
+          name: "Prisma",
+          icon: <SiPrisma className="w-4 h-4 text-[#0C344B]" />,
+        },
+        {
+          name: "Mongoose",
           icon: <SiMongodb className="w-4 h-4 text-[#47A248]" />,
         },
         {
@@ -122,6 +149,22 @@ const SkillsSection = () => {
         {
           name: "GraphQL",
           icon: <SiGraphql className="w-4 h-4 text-[#E10098]" />,
+        },
+        {
+          name: "Socket.IO",
+          icon: <SiSocketdotio className="w-4 h-4 text-[#01041A]" />,
+        },
+        {
+          name: "BullMQ",
+          icon: <SiRedis className="w-4 h-4 text-[#DC443F]" />,
+        },
+        {
+          name: "JWT",
+          icon: <BsGrid1X2 className="w-4 h-4 text-[#FF6C37]" />,
+        },
+        {
+          name: "SQL",
+          icon: <BsFileEarmarkCode className="w-4 h-4 text-[#3776AB]" />,
         },
       ],
     },
@@ -264,3 +307,4 @@ const SkillsSection = () => {
 };
 
 export default SkillsSection;
+

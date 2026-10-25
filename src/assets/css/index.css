@@ -1,6 +1,4 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
 @keyframes float-slow {
   0%,
@@ -202,10 +200,11 @@ pre[class*="language-"] {
 
 @layer base {
   * {
-    @apply border-border;
+    border-color: transparent;
   }
   body {
-    @apply bg-background text-foreground;
+    background-color: #04081A;
+    color: #ffffff;
   }
 }
 /* Add these classes to adjust the grid colors in the top-left and bottom-right */
@@ -218,3 +217,4 @@ pre[class*="language-"] {
   background-color: white;
   opacity: 0.8; /* Make it more visible */
 }
+

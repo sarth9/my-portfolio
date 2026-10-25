@@ -44,3 +44,4 @@ const AnimatedGrid = () => {
 };
 
 export default AnimatedGrid;
+

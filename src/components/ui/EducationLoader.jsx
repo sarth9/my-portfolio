@@ -19,3 +19,4 @@ const EducationLoader = () => {
 };
 
 export default EducationLoader;
+

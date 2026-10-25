@@ -7,7 +7,11 @@ import {
   BookOpen,
   GraduationCap,
   Trophy,
+  Cloud,
+  Cpu,
+  Database,
 } from "lucide-react";
+import { FaReact } from "react-icons/fa";
 import { motion } from "framer-motion";
 
 const EducationSection = () => {
@@ -15,25 +19,22 @@ const EducationSection = () => {
 
   const educationData = [
     {
-      degree: "Secondary School Certificate (SSC)",
-      school: "Natore Textile Institute",
-      mascot: "📘",
-      year: "2019-2021",
-      achievements: ["GPA: 4.89", "Subject: Science"],
-      skills: ["Mathematics", "Physics", "Chemistry", "Biology"],
+      degree: "Bachelor of Engineering in Computer Science",
+      school: "Chandigarh University, Punjab, India",
+      mascot: "🎓",
+      year: "2026",
+      achievements: ["Graduated 2026", "Computer Science Engineering"],
+      skills: ["Software Engineering", "Data Structures", "Algorithms", "DBMS", "Operating Systems", "OOP"],
       description:
-        "Focused on core science subjects with emphasis on practical laboratory work and scientific research methodologies.",
+        "Completed a comprehensive Computer Science Engineering program with a focus on software development, database management, and modern computing technologies.",
     },
-    {
-      degree: "Higher Secondary Certificate (HSC)",
-      school: "Dottopara Model Degree College",
-      mascot: "📗",
-      year: "2021-2023",
-      achievements: ["GPA: 4.25", "Subject: Arts"],
-      skills: ["Literature", "Social Studies", "Economics", "History"],
-      description:
-        "Developed strong analytical and critical thinking skills through comprehensive study of humanities and social sciences.",
-    },
+  ];
+
+  const certifications = [
+    { name: "React Native (Meta)", icon: <FaReact className="w-4 h-4" /> },
+    { name: "Deep Learning for Computer Vision (Coursera)", icon: <Cpu className="w-4 h-4" /> },
+    { name: "Networking & Cloud Computing (Microsoft)", icon: <Cloud className="w-4 h-4" /> },
+    { name: "SQL (IBM)", icon: <Database className="w-4 h-4" /> },
   ];
 
   const containerVariants = {
@@ -154,6 +155,33 @@ const EducationSection = () => {
               </div>
             </motion.div>
           ))}
+        </motion.div>
+
+        <motion.div
+          variants={containerVariants}
+          initial="hidden"
+          animate="visible"
+          className="mt-16"
+        >
+          <h3 className="text-2xl font-bold text-white mb-6 flex items-center gap-3">
+            <GraduationCap className="w-7 h-7 text-teal-400" />
+            Certifications
+          </h3>
+          <div className="flex flex-wrap gap-4">
+            {certifications.map((cert, i) => (
+              <div
+                key={i}
+                className="flex items-center gap-3 px-4 py-3 rounded-lg bg-gray-900/50 border border-gray-700 backdrop-blur-sm"
+              >
+                <div className="p-2 rounded-lg bg-teal-500/10 text-teal-400">
+                  {cert.icon}
+                </div>
+                <span className="text-gray-200 font-medium">
+                  {cert.name}
+                </span>
+              </div>
+            ))}
+          </div>
         </motion.div>
       </div>
     </section>
